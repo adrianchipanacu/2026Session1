@@ -1,33 +1,37 @@
+
+import controlador.ControladorOperaciones;
+import java.util.Scanner;
+import modelo.Operacion;
+import vista.frmOperaciones;
 /*
  * Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
- */
 
 /**
  *
- * @author adrian_pc
+ * @author F20LAB207E02
  */
-import java.util.Scanner;
-import modelo.Operacion;
-
 public class Session01 {
 
     public static void main(String[] args) {
         
+        Operacion modelo = new Operacion(20,30);
+        frmOperaciones vista = new frmOperaciones();
+        
+        ControladorOperaciones controlador = new ControladorOperaciones(modelo, vista);
+        controlador.iniciar();
+                
+        /*
         Scanner teclado = new Scanner(System.in);
-        Operacion operacion = new Operacion();
         
-        System.out.println("Ingrese un primer valor: ");
-        int numero = teclado.nextInt();
-        operacion.setOperador1(numero);
+        System.out.println("op1: ");
+        int op1 = teclado.nextInt();
+        System.out.println("op2: ");
+        int op2 = teclado.nextInt();
         
-        System.out.println("Ingrese un segundo valor: ");
-        numero = teclado.nextInt();
-        operacion.setOperador2(numero);
+        Operacion operacion1 = new Operacion(op1,op2);
+        operacion1.printOps();
         
-        System.out.println("La suma es " + operacion.sumar());
-        System.out.println("La resta es " + operacion.restar());
-        System.out.println("La multiplicacion es " + operacion.multiplicar());
-        System.out.println("La division es " + operacion.dividir());
-        
+        System.out.println("suma: " + operacion1.sumar());
+        */
     }
 }
